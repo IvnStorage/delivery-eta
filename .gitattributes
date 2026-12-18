@@ -1,0 +1,7 @@
+*.py text eol=lf
+*.md text eol=lf
+/config.json text eol=lf
+/requirements.txt text eol=lf
+/reports/*.json -text
+/artifacts/*.json -text
+*.csv -text

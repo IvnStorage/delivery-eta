@@ -1,0 +1,19 @@
+{
+  "name": "median",
+  "schema": "warehouse-v1",
+  "feature_names": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "data_sha256": "d110cb1d3f61252edac16f1aacd2d6d461790826d18e1534a8d71f12fcf45023",
+  "code_sha256": "58304bd59c5bcc1f263f61382a26a3990f920dc5274375136faffacf5a722ea0",
+  "model": {
+    "kind": "median",
+    "intercept": 42.147149237197375
+  },
+  "radius": 20.809780001041307,
+  "fallback": 42.147149237197375,
+  "fallback_radius": 20.809780001041307,
+  "version": "e1248cf2ec40a60e"
+}

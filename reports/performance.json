@@ -1,0 +1,95 @@
+{
+  "machine": "Windows-11-10.0.22631-SP0",
+  "cpu": "Intel64 Family 6 Model 58 Stepping 9, GenuineIntel",
+  "http": {
+    "reference": {
+      "variant": "reference",
+      "target_rps": 20,
+      "n": 240,
+      "errors": 0,
+      "bundle_bytes": 955,
+      "rss_bytes_by_repeat": [
+        37744640,
+        37740544,
+        37740544
+      ],
+      "achieved_rps": 20.0,
+      "scheduled_ms_p50": 4.365100000086386,
+      "scheduled_ms_p95": 25.61329500007332,
+      "client_ms_p50": 3.812299999935931,
+      "client_ms_p95": 24.96911500010128,
+      "service_ms_p50": 0.4220499999973981,
+      "service_ms_p95": 0.7573350001052851
+    },
+    "optimized": {
+      "variant": "optimized",
+      "target_rps": 20,
+      "n": 240,
+      "errors": 0,
+      "bundle_bytes": 756,
+      "rss_bytes_by_repeat": [
+        37408768,
+        37408768,
+        37408768
+      ],
+      "achieved_rps": 20.0,
+      "scheduled_ms_p50": 4.419900000129928,
+      "scheduled_ms_p95": 25.84619499995142,
+      "client_ms_p50": 3.818000000023858,
+      "client_ms_p95": 25.28273999993189,
+      "service_ms_p50": 0.1761500000156957,
+      "service_ms_p95": 0.30449000007592975
+    },
+    "probe": {
+      "variant": "probe",
+      "target_rps": 40,
+      "n": 160,
+      "errors": 0,
+      "bundle_bytes": 756,
+      "rss_bytes_by_repeat": [
+        37720064
+      ],
+      "achieved_rps": 40.0,
+      "scheduled_ms_p50": 4.389749999859305,
+      "scheduled_ms_p95": 25.90614999982107,
+      "client_ms_p50": 3.6440999999740598,
+      "client_ms_p95": 25.620570000023683,
+      "service_ms_p50": 0.1371500000004744,
+      "service_ms_p95": 0.30461500000455993
+    },
+    "refresh": {
+      "variant": "refresh",
+      "target_rps": 20,
+      "n": 80,
+      "errors": 0,
+      "bundle_bytes": 754,
+      "rss_bytes_by_repeat": [
+        37548032
+      ],
+      "achieved_rps": 20.0,
+      "scheduled_ms_p50": 12.869200000068304,
+      "scheduled_ms_p95": 26.724265000007108,
+      "client_ms_p50": 10.638150000090718,
+      "client_ms_p95": 26.452219999885074,
+      "service_ms_p50": 0.13080000007903436,
+      "service_ms_p95": 0.2568099998939033
+    }
+  },
+  "model_microseconds": {
+    "reference": {
+      "p50": 101.7,
+      "p95": 193.815
+    },
+    "optimized": {
+      "p50": 5.0,
+      "p95": 7.3
+    }
+  },
+  "gates": {
+    "reference": true,
+    "optimized": true,
+    "probe": true,
+    "refresh": true
+  },
+  "use_optimized": true
+}

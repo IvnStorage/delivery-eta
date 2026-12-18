@@ -1,0 +1,35 @@
+{
+  "name": "linear-fused",
+  "schema": "warehouse-v1",
+  "feature_names": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "data_sha256": "d110cb1d3f61252edac16f1aacd2d6d461790826d18e1534a8d71f12fcf45023",
+  "code_sha256": "58304bd59c5bcc1f263f61382a26a3990f920dc5274375136faffacf5a722ea0",
+  "model": {
+    "kind": "linear",
+    "powers": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "coef": [
+      0.0402104881605572,
+      16.645715690559044,
+      6.1412237101461224
+    ],
+    "intercept": 12.539898785225773
+  },
+  "radius": 5.522956828193593,
+  "fallback": 42.147149237197375,
+  "fallback_radius": 20.809780001041307,
+  "version": "82be1f502a596b4b"
+}

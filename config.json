@@ -1,0 +1,29 @@
+{
+  "seed": 2026,
+  "origin_utc": "2026-01-01T00:00:00Z",
+  "orders_per_day": 160,
+  "warehouses": ["w1", "w2", "w3", "w4"],
+  "rain_probability": 0.25,
+  "distance_km_range": [0, 1000],
+  "warehouse_load_range": [0, 1],
+  "noise_sd_hours": 3,
+  "warehouse_observation_seconds": 3600,
+  "late_observation_probability": 0.15,
+  "max_ingest_seconds": 3600,
+  "replay_distance_min_km": 450,
+  "periods": {
+    "train": [0, 21, 21],
+    "selection": [28, 35, 42],
+    "calibration": [35, 42, 49],
+    "test": [49, 63, 70],
+    "replay_train": [70, 77, 85],
+    "replay_calibration": [77, 84, 92],
+    "update_test": [98, 105, 113]
+  },
+  "slices": {"long_route_km": 750, "high_load": 0.75},
+  "validation": {"nonlinear_min_gain_hours": 0.15, "bootstrap_draws": 1999, "target_coverage": 0.90},
+  "service": {"timeout_ms": 20, "budget_p95_ms": 100, "workers": 8},
+  "benchmark": {"rps": 20, "seconds": 4, "repeats": 3, "warmup": 20, "probe_rps": 40},
+  "release": {"window_orders": 80, "min_orders": 60, "canary_percent": 25, "error_limit": 0.01, "consecutive_windows": 2, "psi_limit": 0.2},
+  "update": {"mae_tolerance_hours": 0.10, "coverage_range": [0.85, 0.95], "max_width_hours": 18, "max_underestimate_hours": 2.5}
+}

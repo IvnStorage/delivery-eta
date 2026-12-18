@@ -1,0 +1,76 @@
+{
+  "seed": 2026,
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "code_sha256": "58304bd59c5bcc1f263f61382a26a3990f920dc5274375136faffacf5a722ea0",
+  "config_sha256": "4d7daabe78cfe61ec98e2038421421276f3a74822c7f3b15e0fd90fb215c052d",
+  "splits": {
+    "train": {
+      "start_day": 0,
+      "end_day_exclusive": 21,
+      "snapshot_day": 21,
+      "n": 3065,
+      "immature_excluded": 295,
+      "orders_in_period": 3360
+    },
+    "selection": {
+      "start_day": 28,
+      "end_day_exclusive": 35,
+      "snapshot_day": 42,
+      "n": 1120,
+      "immature_excluded": 0,
+      "orders_in_period": 1120
+    },
+    "calibration": {
+      "start_day": 35,
+      "end_day_exclusive": 42,
+      "snapshot_day": 49,
+      "n": 1120,
+      "immature_excluded": 0,
+      "orders_in_period": 1120
+    },
+    "test": {
+      "start_day": 49,
+      "end_day_exclusive": 63,
+      "snapshot_day": 70,
+      "n": 2240,
+      "immature_excluded": 0,
+      "orders_in_period": 2240
+    },
+    "replay_train": {
+      "start_day": 70,
+      "end_day_exclusive": 77,
+      "snapshot_day": 85,
+      "n": 1120,
+      "immature_excluded": 0,
+      "orders_in_period": 1120
+    },
+    "replay_calibration": {
+      "start_day": 77,
+      "end_day_exclusive": 84,
+      "snapshot_day": 92,
+      "n": 1120,
+      "immature_excluded": 0,
+      "orders_in_period": 1120
+    },
+    "update_test": {
+      "start_day": 98,
+      "end_day_exclusive": 105,
+      "snapshot_day": 113,
+      "n": 1120,
+      "immature_excluded": 0,
+      "orders_in_period": 1120
+    }
+  },
+  "data": {
+    "orders.json": "8790841368f6816427db76378a9dd6aabdaacea4e8e5de388db9875d1d73c577",
+    "warehouse.json": "28122231be92cf5783494750b011438393c219ef1922de470b2507c793ed4086"
+  },
+  "dataset_sha256": "d110cb1d3f61252edac16f1aacd2d6d461790826d18e1534a8d71f12fcf45023",
+  "artifacts": {
+    "incumbent.json": "0895bc2b5eb4207baa8a85b2c1d44904f4d8e02e3b7d6dda81764b0b02bf5720",
+    "optimized.json": "6664064ab65706f3f1cebc3684d3aaa17b4a55f26961fd8d958d3dc3aacc9a53",
+    "reference.json": "001e0d62102c6e2ee1b96c89400bf4e82a34991dd7409457eadd95df7cf01544",
+    "refresh.json": "bc032da8c8667b1da2bfb9a268fa73896a1da78e838786030ed6961c9abd17cf"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "reference": {
+    "n": 1120,
+    "mae_hours": 2.772373220884952,
+    "mean_underestimate_hours": 1.3547892239848913,
+    "underestimated": 562,
+    "coverage": 0.8821428571428571,
+    "mean_width_hours": 11.045913656387185
+  },
+  "candidate": {
+    "n": 1120,
+    "mae_hours": 2.7734820754368488,
+    "mean_underestimate_hours": 1.3546358096908258,
+    "underestimated": 560,
+    "coverage": 0.8776785714285714,
+    "mean_width_hours": 10.91537371833104
+  },
+  "checks": {
+    "mae": true,
+    "coverage": true,
+    "width": true,
+    "underestimate": true,
+    "http": true
+  },
+  "admitted_to_shadow": true,
+  "version": "c05b2f06866fdf04",
+  "training_rows": 4185,
+  "calibration_rows": 1120,
+  "active_after_replay": "e1248cf2ec40a60e"
+}

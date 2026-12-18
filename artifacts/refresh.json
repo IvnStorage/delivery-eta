@@ -1,0 +1,35 @@
+{
+  "name": "refresh-fused",
+  "schema": "warehouse-v1",
+  "feature_names": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "data_sha256": "d110cb1d3f61252edac16f1aacd2d6d461790826d18e1534a8d71f12fcf45023",
+  "code_sha256": "58304bd59c5bcc1f263f61382a26a3990f920dc5274375136faffacf5a722ea0",
+  "model": {
+    "kind": "linear",
+    "powers": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "coef": [
+      0.040136261099235924,
+      16.6017673717932,
+      6.118379005486365
+    ],
+    "intercept": 12.622581839803047
+  },
+  "radius": 5.45768685916552,
+  "fallback": 45.662378041289735,
+  "fallback_radius": 17.70107635135208,
+  "version": "c05b2f06866fdf04"
+}

@@ -1,0 +1,51 @@
+{
+  "chosen": "linear",
+  "selection_mae": {
+    "median": 11.355898468619923,
+    "linear": 2.557683597896995,
+    "quadratic": 2.5660821539609575
+  },
+  "test": {
+    "median": {
+      "n": 2240,
+      "mae_hours": 11.225194428511477,
+      "mean_underestimate_hours": 5.865583516740185,
+      "underestimated": 1160,
+      "coverage": 0.8848214285714285,
+      "mean_width_hours": 41.619560002082615
+    },
+    "linear": {
+      "n": 2240,
+      "mae_hours": 2.652318693120943,
+      "mean_underestimate_hours": 1.2778144019024023,
+      "underestimated": 1111,
+      "coverage": 0.9044642857142857,
+      "mean_width_hours": 11.045913656387185
+    },
+    "quadratic": {
+      "n": 2240,
+      "mae_hours": 2.6597969976984723,
+      "mean_underestimate_hours": 1.2821251323579508,
+      "underestimated": 1111,
+      "coverage": 0.903125,
+      "mean_width_hours": 10.994159031214975
+    }
+  },
+  "bootstrap": {
+    "unit": "UTC day",
+    "blocks": 14,
+    "gain_hours": 8.572875735390532,
+    "low": 8.315298257271866,
+    "high": 8.850190554434274
+  },
+  "optimization_delta_hours": 1.4210854715202004e-14,
+  "optimized_test": {
+    "n": 2240,
+    "mae_hours": 2.652318693120943,
+    "mean_underestimate_hours": 1.2778144019024005,
+    "underestimated": 1111,
+    "coverage": 0.9044642857142857,
+    "mean_width_hours": 11.045913656387185
+  },
+  "parity_max_error": 1.4210854715202004e-14
+}
